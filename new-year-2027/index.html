@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050507" />
+    <meta name="description" content="A colorful, full-photo ASCII New Year animation." />
+    <title>My Favourite Pair of Eyes — 2027</title>
+    <link rel="stylesheet" href="portrait.css" />
+    <script src="portrait.js" defer></script>
+  </head>
+  <body>
+    <main class="keepsake">
+      <section class="portrait-frame" aria-label="Full photograph rendered as a colorful ASCII animation">
+        <canvas
+          id="portrait"
+          role="img"
+          aria-label="The complete supplied photograph, animated in colored dots"
+        ></canvas>
+        <canvas id="particles" aria-hidden="true"></canvas>
+      </section>
+
+      <section class="dedication" id="dedication" aria-live="polite">
+        <h1>HAPPY NEW YEAR <span>2027</span></h1>
+        <p>Another year, and still my favorite pair of eyes.</p>
+      </section>
+    </main>
+
+    <img id="local-reference" src="assets/eyes-reference.jpg" alt="" hidden />
+  </body>
+</html>
